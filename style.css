@@ -1,0 +1,54 @@
+h1{
+    font-family: 'Irish Grover', monospace;
+    font-size: 2rem;
+    color: #000000;
+}
+
+p{
+    font-family: 'Irish Grover', monospace;
+    font-size: 1rem;
+    color: #000000;
+}
+
+*{
+    cursor : url('images/joint2.0.png'), url('images/joint2.0.png'), auto;
+}
+
+.marquee-container {
+ 
+    width: 25%; 
+    
+    display: inline-block; 
+    vertical-align: middle;
+    margin-left: 20px; 
+    
+    overflow: hidden; 
+}
+
+.marquee-container {
+  
+    float: right; 
+    
+  
+    width: 72%; 
+    
+   
+    margin-right: 40px; 
+    
+   
+    
+    overflow: hidden;
+}
+
+.marquee-container marquee {
+    font-family: 'Irish Grover', cursive;
+    font-size: 3rem;
+    color: #000000;
+}
+
+body{
+
+background-color: #000000;
+
+    cursor : url('images/joint2.0.png'), auto;
+}
